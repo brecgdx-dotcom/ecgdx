@@ -1,0 +1,13 @@
+fastai==1.0.61
+fastprogress==1.0.0
+pandas==1.1.5
+matplotlib==3.3.2
+tqdm==4.54.0
+pyyaml==5.3.1
+pillow>=8.0.1
+scikit-image==0.19.3
+
+# New for LLM and features/plotting
+openai>=1.0.0
+ecg-plot==0.2.8
+neurokit2==0.2.7
