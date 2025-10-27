@@ -1,0 +1,47 @@
+# Python / Backend
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.env
+.env.*
+.venv/
+venv/
+backend/venv*/
+backend/tmp/
+backend/*.png
+
+# Datasets e modelos (NÃO versionar)
+data/
+output/
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.pt
+*.pkl
+*.npz
+*.npy
+
+# Flutter / Dart
+**/build/
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+# pubspec.lock é opcional versionar
+
+# Plataformas geradas pelo Flutter (se existirem)
+android/
+ios/
+macos/
+windows/
+linux/
+web/
+
+# IDE/OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
